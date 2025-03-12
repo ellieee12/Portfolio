@@ -19,6 +19,7 @@ body{
     color: black;
     margin : 0 20px;
 }
+
 .img-container{
     position: relative;
     height:550px;
@@ -74,6 +75,7 @@ body{
     margin-left: 100px;
     margin-right: 100px;
 }
+
 
 .about-me-text{
     margin-left: 30px;
@@ -373,3 +375,69 @@ input:focus, textarea:focus {
 .arrow:hover{
     transform: scale(1.15);
 }
+.flip-box-front img{height:400px; width: 400px}
+.flip-box-back img{height:400px; width: 400px;}
+
+@media only screen and (max-width:1000px){
+    .msia-france-text{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 0;
+        justify-content: flex-start;
+    }
+    .msia-france{
+        display: flex;
+        flex-direction: column;
+        margin-left: 50px;
+        margin-right: 50px;
+        justify-content: flex-start;
+    }
+    .msia-france-text img{
+        object-fit: contain;
+        width:90%;
+        height: auto;
+        margin-bottom: 0;
+    }
+    .div-download-cv{
+        display: flex;
+        flex-direction: column;
+        row-gap: 20px;
+    }
+    .about-me-text{
+        margin:0;
+    }
+    .about-me-text h1{
+        margin-top: 0;
+    }
+    .about-me-section{
+        display:flex;
+        flex-direction: column;
+        margin-left: 50px;
+        margin-right: 50px;
+    }
+
+    .div-contacts-liste{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 20px;
+    }
+    .div-projets{margin : 0px 50px;}
+    .div-projets-img {align-items: center;}
+    .div-projets-img img{
+        height : auto;
+        width : 90%;
+        margin-bottom: 20px;
+    }
+    .div-projets-projet{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .flip-box{height:200px; width: 200px;}
+    .flip-box-inner{height:200px; width: 200px;}
+    .flip-box-front img{height:200px; width: 200px;}
+    .flip-box-back img{height:200px; width: 200px;}
+}
+

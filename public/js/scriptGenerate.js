@@ -1,7 +1,6 @@
 function generateNav(){
     let nav = document.getElementById("nav");
-    let p = document.createElement("p");
-    p.innerText = "ELLISA EE";
+    let p = createLink("Ellisa EE","./index.html");
     let div = document.createElement("div");
     let aboutMe = createLink("About Me","#about-me");
     let etudes = createLink("Etudes en France","#etudes");

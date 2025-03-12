@@ -2,14 +2,13 @@ const baseURL = "http://localhost:8000/";
 const resource = "projects.php";
 function generateNav(){
     let nav = document.getElementById("nav");
-    let p = document.createElement("p");
-    p.innerText = "ELLISA EE";
+    let p = createLink("Ellisa EE","./index.html");
     let div = document.createElement("div");
-    let aboutMe = createLink("About Me","index.html");
-    let etudes = createLink("Etudes en France","#");
-    let comp = createLink("Compétences","#");
-    let benevol = createLink("Bénévolat","#");
-    let contact = createLink("Contact","#");
+    let aboutMe = createLink("About Me","./index.html");
+    let etudes = createLink("Etudes en France","#etudes");
+    let comp = createLink("Projets","#div-projets");
+    let benevol = createLink("Bénévolat","#benevolat");
+    let contact = createLink("Contact","#contact");
 
     nav.appendChild(p);
     div.appendChild(aboutMe);
